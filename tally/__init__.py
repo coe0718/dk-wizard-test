@@ -19,4 +19,4 @@ def chunks(values, size):
 
 def clamp(value, low, high):
     """``value``, kept between ``low`` and ``high``, both included."""
-    return min(low, max(high, value))
+    return max(low, min(high, value))

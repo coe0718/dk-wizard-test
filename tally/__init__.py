@@ -15,3 +15,9 @@ def chunks(values, size):
         raise ValueError("size must be at least 1")
     values = list(values)
     return [values[start:start + size] for start in range(0, len(values), size)]
+
+
+def top(values, count):
+    """The ``count`` largest of ``values``, largest first. ``values`` is not changed."""
+    values.sort(reverse=True)
+    return values[:count]

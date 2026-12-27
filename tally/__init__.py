@@ -15,3 +15,8 @@ def chunks(values, size):
         raise ValueError("size must be at least 1")
     values = list(values)
     return [values[start:start + size] for start in range(0, len(values), size)]
+
+
+def total(values):
+    """The sum of ``values``; 0 when there are none."""
+    return sum(values)

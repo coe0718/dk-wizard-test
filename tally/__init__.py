@@ -15,3 +15,8 @@ def chunks(values, size):
         raise ValueError("size must be at least 1")
     values = list(values)
     return [values[start:start + size] for start in range(0, len(values), size)]
+
+
+def clamp(value, low, high):
+    """``value``, kept between ``low`` and ``high``, both included."""
+    return max(low, min(high, value))
